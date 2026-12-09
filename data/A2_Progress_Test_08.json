@@ -1,0 +1,424 @@
+{
+  "level": "A2",
+  "title": "VTG · A2 Progress Test 8",
+  "heading": "A2 Progress Test 8",
+  "kicker": "VTG English · Cambridge English Empower",
+  "quiz_name": "A2 Progress Test 8 (Empower)",
+  "footer": "VTG English · Cambridge English Empower A2 Progress Test 8 · © UCLES 2022",
+  "minutes": 40,
+  "audio": "audio/A2_Progress_Test_08.mp3",
+  "parts": [
+    {
+      "id": "part1",
+      "label": "Part 1",
+      "name": "Listening — Choose the best reply",
+      "nav": "Nghe",
+      "rubric": "Questions 1 – 8. You will hear eight short sentences. For each one, choose the best reply. You will hear each sentence twice.",
+      "audio": true,
+      "kind": "mcq",
+      "layout": "col",
+      "qs": [
+        {
+          "no": 1,
+          "opts": [
+            "You’re welcome.",
+            "That’s all right.",
+            "Come and sit down."
+          ],
+          "correct": "C"
+        },
+        {
+          "no": 2,
+          "opts": [
+            "Poor you.",
+            "Excuse me.",
+            "I’m sorry I can’t."
+          ],
+          "correct": "A"
+        },
+        {
+          "no": 3,
+          "opts": [
+            "Oh, you poor thing.",
+            "Yes, I feel a bit sick actually.",
+            "What’s the matter?"
+          ],
+          "correct": "B"
+        },
+        {
+          "no": 4,
+          "opts": [
+            "I’ve got toothache.",
+            "I’m not surprised.",
+            "I’m really sorry."
+          ],
+          "correct": "A"
+        },
+        {
+          "no": 5,
+          "opts": [
+            "Oh, dear.",
+            "Oh, yes.",
+            "Oh, well."
+          ],
+          "correct": "A"
+        },
+        {
+          "no": 6,
+          "opts": [
+            "What’s the matter?",
+            "Can I sit down?",
+            "I’ve got a temperature."
+          ],
+          "correct": "A"
+        },
+        {
+          "no": 7,
+          "opts": [
+            "Yes, my back hurts.",
+            "No, I’ve got a really bad cold.",
+            "Oh, you don’t look well."
+          ],
+          "correct": "B"
+        },
+        {
+          "no": 8,
+          "opts": [
+            "It doesn’t matter.",
+            "I’m not sure.",
+            "You don’t look well."
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "label": "Part 2",
+      "name": "Health, fitness and appearance",
+      "nav": "Từ vựng",
+      "rubric": "Questions 9 – 16. Read the sentences about health, fitness and appearance. Choose the missing word (A, B or C) for each space.",
+      "kind": "mcq",
+      "layout": "row",
+      "qs": [
+        {
+          "no": 9,
+          "text": "Harry and Joe often <span class='gap'></span> sailing together because they both love being on the sea.",
+          "opts": [
+            "go",
+            "play",
+            "have"
+          ],
+          "correct": "A"
+        },
+        {
+          "no": 10,
+          "text": "Do you want to <span class='gap'></span> badminton with us tomorrow?",
+          "opts": [
+            "go",
+            "play",
+            "make"
+          ],
+          "correct": "B"
+        },
+        {
+          "no": 11,
+          "text": "Tom ate his dinner too quickly, and now his <span class='gap'></span> hurts.",
+          "opts": [
+            "back",
+            "neck",
+            "stomach"
+          ],
+          "correct": "C"
+        },
+        {
+          "no": 12,
+          "text": "Did you hurt your <span class='gap'></span> when you did that last yoga exercise?",
+          "opts": [
+            "position",
+            "neck",
+            "floor"
+          ],
+          "correct": "B"
+        },
+        {
+          "no": 13,
+          "text": "Jenny was ill and now she looks quite <span class='gap'></span>.",
+          "opts": [
+            "thin",
+            "straight",
+            "long"
+          ],
+          "correct": "A"
+        },
+        {
+          "no": 14,
+          "text": "There’s lots of ice on the river this winter, so we can <span class='gap'></span> on it.",
+          "opts": [
+            "swim",
+            "skate",
+            "ski"
+          ],
+          "correct": "B"
+        },
+        {
+          "no": 15,
+          "text": "My brother and I both have dark hair, but my sister’s hair is <span class='gap'></span>.",
+          "opts": [
+            "fair",
+            "brown",
+            "black"
+          ],
+          "correct": "A"
+        },
+        {
+          "no": 16,
+          "text": "My grandma <span class='gap'></span> exercises to keep fit.",
+          "opts": [
+            "does",
+            "makes",
+            "plays"
+          ],
+          "correct": "A"
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "label": "Part 3",
+      "name": "Sport, health and the body",
+      "nav": "Điền chữ",
+      "rubric": "Questions 17 – 24. Read the descriptions of some words about sport, health and the body. What are the missing words? The first letter is already there. There is one space for each other letter in the word.",
+      "kind": "input",
+      "layout": "col",
+      "qs": [
+        {
+          "no": 17,
+          "text": "You have five of these on each hand.",
+          "pattern": "f _ _ _ _ _ _",
+          "correct": "fingers"
+        },
+        {
+          "no": 18,
+          "text": "You hit a small white ball across grass in this game.",
+          "pattern": "g _ _ _",
+          "correct": "golf"
+        },
+        {
+          "no": 19,
+          "text": "You are this if you do a lot of sport and exercise.",
+          "pattern": "f _ _",
+          "correct": "fit"
+        },
+        {
+          "no": 20,
+          "text": "You do this sport on mountains in winter.",
+          "pattern": "s _ _ _ _ _ _ _ _ _ _ _",
+          "correct": "snowboarding"
+        },
+        {
+          "no": 21,
+          "text": "You have five of these on each foot.",
+          "pattern": "t _ _ _",
+          "correct": "toes"
+        },
+        {
+          "no": 22,
+          "text": "You play this ball game in teams on grass.",
+          "pattern": "r _ _ _ _",
+          "correct": "rugby"
+        },
+        {
+          "no": 23,
+          "text": "In which sport can you also catch some healthy food?",
+          "pattern": "f _ _ _ _ _ _",
+          "correct": "fishing"
+        },
+        {
+          "no": 24,
+          "text": "This is another word for pretty.",
+          "pattern": "a _ _ _ _ _ _ _ _ _",
+          "correct": "attractive"
+        }
+      ]
+    },
+    {
+      "id": "part4",
+      "label": "Part 4",
+      "name": "Reading — Mo Farah",
+      "nav": "Đọc",
+      "rubric": "Questions 25 – 32. Read the text about a British athlete called Mo Farah. Choose the best answer (A, B or C) for each space.",
+      "kind": "mcq",
+      "layout": "row",
+      "passage": {
+        "title": "Mo Farah",
+        "html": "<p>Mo Farah was born in Somalia in East Africa. When he was eight, he moved to London. Life in Britain was hard for Mo because he could only speak a few words of English. He <span class=\"bl\">(25) ……</span> read any English or understand what people said. He <span class=\"bl\">(26) ……</span> to work very hard at school, because the lessons were difficult for him. The only thing that Mo <span class=\"bl\">(27) ……</span> do well was play football, because he could <span class=\"bl\">(28) ……</span> fast. He was good at sports, so he <span class=\"bl\">(29) ……</span> to work hard in sports lessons. Mo became a top runner, and he went to a special sports college where he had to practise very hard.</p><p>Then in the 2012 Olympics he won gold twice – in the 5,000 and 10,000 metres. Today life is good for Mo. He <span class=\"bl\">(30) ……</span> speak perfect English and he’s a famous sportsman. He has a lot of money, so he doesn’t <span class=\"bl\">(31) ……</span> to do any work if he doesn’t want to. But he still <span class=\"bl\">(32) ……</span> to go running every day. Why? Because he wants to win gold again!</p>"
+      },
+      "qs": [
+        {
+          "no": 25,
+          "opts": [
+            "couldn’t",
+            "could",
+            "can’t"
+          ],
+          "correct": "A"
+        },
+        {
+          "no": 26,
+          "opts": [
+            "has",
+            "had",
+            "have"
+          ],
+          "correct": "B"
+        },
+        {
+          "no": 27,
+          "opts": [
+            "could",
+            "can’t",
+            "can"
+          ],
+          "correct": "A"
+        },
+        {
+          "no": 28,
+          "opts": [
+            "run",
+            "ran",
+            "running"
+          ],
+          "correct": "A"
+        },
+        {
+          "no": 29,
+          "opts": [
+            "don’t have",
+            "didn’t have",
+            "had not"
+          ],
+          "correct": "B"
+        },
+        {
+          "no": 30,
+          "opts": [
+            "could",
+            "can",
+            "couldn’t"
+          ],
+          "correct": "B"
+        },
+        {
+          "no": 31,
+          "opts": [
+            "have",
+            "has",
+            "had"
+          ],
+          "correct": "A"
+        },
+        {
+          "no": 32,
+          "opts": [
+            "hasn’t",
+            "have",
+            "has"
+          ],
+          "correct": "C"
+        }
+      ]
+    },
+    {
+      "id": "part5",
+      "label": "Part 5",
+      "name": "Grammar — can / could / have to",
+      "nav": "Ngữ pháp",
+      "rubric": "Questions 33 – 40. Read the sentences about sport and exercise. Choose the best answer (A, B or C) for each space.",
+      "kind": "mcq",
+      "layout": "row",
+      "qs": [
+        {
+          "no": 33,
+          "text": "<span class='gap'></span> to wear special shoes to play hockey?",
+          "opts": [
+            "You have",
+            "Do you have",
+            "Have you"
+          ],
+          "correct": "B"
+        },
+        {
+          "no": 34,
+          "text": "To run a marathon, you <span class='gap'></span> to be very fit.",
+          "opts": [
+            "has",
+            "haven’t",
+            "have"
+          ],
+          "correct": "C"
+        },
+        {
+          "no": 35,
+          "text": "‘Do you have to play rugby at school?’ ‘No, we <span class='gap'></span>.’",
+          "opts": [
+            "didn’t",
+            "do",
+            "don’t"
+          ],
+          "correct": "C"
+        },
+        {
+          "no": 36,
+          "text": "I want to join the beginners’ class because I <span class='gap'></span> dance very well.",
+          "opts": [
+            "couldn’t",
+            "could",
+            "can’t"
+          ],
+          "correct": "C"
+        },
+        {
+          "no": 37,
+          "text": "Bill cycles to work, so he <span class='gap'></span> have to spend hours in the gym every day.",
+          "opts": [
+            "can’t",
+            "doesn’t",
+            "hasn’t"
+          ],
+          "correct": "B"
+        },
+        {
+          "no": 38,
+          "text": "I <span class='gap'></span> play volleyball last week because my back hurt.",
+          "opts": [
+            "can’t",
+            "could",
+            "couldn’t"
+          ],
+          "correct": "C"
+        },
+        {
+          "no": 39,
+          "text": "<span class='gap'></span> ski when you were a child?",
+          "opts": [
+            "Can you",
+            "Could you",
+            "You could"
+          ],
+          "correct": "B"
+        },
+        {
+          "no": 40,
+          "text": "I <span class='gap'></span> only swim a few metres when I started school.",
+          "opts": [
+            "could",
+            "can",
+            "couldn’t"
+          ],
+          "correct": "A"
+        }
+      ]
+    }
+  ]
+}
