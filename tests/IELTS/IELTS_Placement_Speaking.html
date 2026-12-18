@@ -301,16 +301,18 @@ function micErr(e){
    :"<b>Không bật được micro.</b> Kiểm tra micro, đóng các ứng dụng khác đang dùng micro rồi thử lại. ("+esc(n||"lỗi không rõ")+")";
 }
 /* Mức âm lượng: đo bằng setInterval (không phụ thuộc requestAnimationFrame), lưu đỉnh của câu đang ghi. */
-var curLevel=0,clipPeak=0,src=null,meterTimer=null,retried={};
+var curLevel=0,clipPeak=0,src=null,meterTimer=null,retried={},micHeard=false;
 var SILENT=6;   // đỉnh dưới mức này (thang 0-128) = không thu được tiếng
 function measure(){
   if(!analyser)return;
   var d=new Uint8Array(analyser.fftSize);analyser.getByteTimeDomainData(d);
   var m=0;for(var i=0;i<d.length;i++){m=Math.max(m,Math.abs(d[i]-128));}
   curLevel=m;if(phase==="rec")clipPeak=Math.max(clipPeak,m);
+  if(m>6&&!micHeard){micHeard=true;$("mic-msg").textContent="Micro nghe được tiếng em ✓";$("btn-ready").disabled=false;}
   var w=Math.min(100,Math.round(m/60*100));$("meter").style.width=w+"%";$("meter2").style.width=w+"%";
 }
-function attach(st){   // nối luồng micro mới vào bộ đo
+function attach(st){   // nối luồng micro mới vào bộ đo (không đo khi đang ghi: tránh xung đột với MediaRecorder trên iPhone/iPad)
+  if(phase==="rec")return;
   try{
     if(!actx)actx=new (window.AudioContext||window.webkitAudioContext)();
     if(actx.state==="suspended")actx.resume();
@@ -341,7 +343,7 @@ $("btn-mic").onclick=function(){
     $("mic-msg").textContent="Micro hoạt động nếu thanh bên dưới nhảy khi em nói.";$("btn-mic").textContent="Micro đã bật ✓";
     attach(st);
     mime="";["audio/webm;codecs=opus","audio/webm","audio/mp4","audio/ogg;codecs=opus"].forEach(function(m){if(!mime&&MediaRecorder.isTypeSupported(m))mime=m;});
-    $("btn-ready").disabled=false;
+    setTimeout(function(){if(!micHeard){micHeard=true;$("mic-msg").textContent="Chưa nghe thấy tiếng em. Nếu thanh vẫn không nhảy khi em nói, hãy kiểm tra micro hoặc đổi sang Chrome/Safari rồi thử lại.";$("btn-ready").disabled=false;}},12000);
   }).catch(micErr);
 };
 
@@ -389,13 +391,14 @@ function tick(){
 function meterOK(){return !!(analyser&&actx&&actx.state==="running");}
 function recStart(){
   phase="rec";phaseStart=Date.now();chunks=[];clipPeak=0;rec=null;
+  try{clearInterval(meterTimer);meterTimer=null;analyser=null;src=null;if(actx){actx.close();actx=null;}}catch(e){}
   var myIdx=idx;
   var begin=function(){
     if(phase!=="rec"||idx!==myIdx)return;
     try{
       rec=new MediaRecorder(stream,mime?{mimeType:mime,audioBitsPerSecond:32000}:{audioBitsPerSecond:32000});
       rec.ondataavailable=function(ev){if(ev.data&&ev.data.size)chunks.push(ev.data);};
-      rec.start(1000);
+      rec.start();
     }catch(e){rec=null;}
   };
   freshStream().then(begin,function(){begin();});
@@ -408,9 +411,9 @@ function recStop(){
   var peak=meterOK()?clipPeak:-1;
   var fin=function(){
     var blob=new Blob(chunks,{type:(rec&&rec.mimeType)||mime||"audio/webm"});
-    var silent=peak>=0&&peak<SILENT;
+    var silent=blob.size<Math.max(1500,secs*500);
     if(silent&&!retried[it.id]){showSilent(it);return;}   // micro không thu được tiếng: cho ghi lại 1 lần
-    recs.push({id:it.id,part:it.part,question:it.cue?it.q+" | You should say: "+it.cue.pts.join("; "):it.q,seconds:secs,blob:blob,peak:peak});
+    recs.push({id:it.id,part:it.part,question:it.cue?it.q+" | You should say: "+it.cue.pts.join("; "):it.q,seconds:secs,blob:blob,peak:peak,silent:silent});
     next();
   };
   if(rec&&rec.state!=="inactive"){rec.onstop=fin;try{rec.stop();}catch(e){fin();}}else fin();
@@ -470,7 +473,7 @@ function upload(){
     blobB64(r.blob).then(function(b64){
       return postJSON({formType:"placement_speaking",attemptId:attempt,name:student.name,phone:student.phone,
         level:level,test:BANK[level].label,submittedAt:new Date().toISOString(),index:i+1,count:recs.length,
-        tech:"âm lượng "+(r.peak<0?"?":r.peak)+"/128 · "+(r.blob.size/1024).toFixed(0)+"KB · "+navigator.userAgent.slice(0,160),
+        tech:"âm lượng "+(r.peak<0?"?":r.peak)+"/128 · "+(r.blob.size/1024).toFixed(1)+"KB"+(r.silent?" · NGHI IM LẶNG":"")+" · "+navigator.userAgent.slice(0,160),
         rec:{id:r.id,part:r.part,question:r.question,seconds:r.seconds,mime:r.blob.type,ext:extOf(r.blob.type),audio:b64}});
     }).then(function(s){upState[i]=s;renderUp();step();});
   };

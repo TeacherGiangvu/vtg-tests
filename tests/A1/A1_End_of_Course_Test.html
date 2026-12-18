@@ -294,11 +294,14 @@ function spBuild(t){
   return a;
 }
 function pickTest(t){if(spItems.length)return;spTest=t;["A","B"].forEach(function(x){$("pick-"+x).setAttribute("aria-pressed",x===t);});ready();}
-function ready(){$("btn-ready").disabled=!(spTest&&spStream);}
+var micHeard=false,spCtx=null,spFails=0,spTry={};
+function ready(){$("btn-ready").disabled=!(spTest&&spStream&&micHeard);}
+function spWarn(t){var d=document.getElementById("sp-warn");if(!d){d=document.createElement("div");d.id="sp-warn";d.style.cssText="background:#fdecea;border:1px solid #c0392b;color:#8a1f11;padding:10px 12px;border-radius:8px;margin:0 0 10px;font-weight:600";var q=document.getElementById("sp-q");q.parentNode.insertBefore(d,q);}d.textContent=t||"";d.style.display=t?"block":"none";}
 function meterLoop(){
   if(!analyser)return;
   var d=new Uint8Array(analyser.fftSize),m=0;analyser.getByteTimeDomainData(d);
   for(var i=0;i<d.length;i++)m=Math.max(m,Math.abs(d[i]-128));
+  if(m>6&&!micHeard){micHeard=true;$("mic-msg").textContent="Micro nghe được tiếng em ✓";ready();}
   var w=Math.min(100,Math.round(m/60*100))+"%";$("meter").style.width=w;$("meter2").style.width=w;
   requestAnimationFrame(meterLoop);
 }
@@ -311,7 +314,8 @@ function mic(){
   navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){
     spStream=st;$("mic-err").classList.add("hidden");$("btn-mic").textContent="Micro đã bật ✓";
     $("mic-msg").textContent="Nói thử: thanh bên dưới nhảy là được.";
-    try{var c=new (window.AudioContext||window.webkitAudioContext)();analyser=c.createAnalyser();analyser.fftSize=512;c.createMediaStreamSource(st).connect(analyser);meterLoop();}catch(e){}
+    try{var c=spCtx=new (window.AudioContext||window.webkitAudioContext)();if(c.resume)c.resume();analyser=c.createAnalyser();analyser.fftSize=512;c.createMediaStreamSource(st).connect(analyser);meterLoop();}catch(e){micHeard=true;}
+    setTimeout(function(){if(!micHeard){micHeard=true;$("mic-msg").textContent="Chưa nghe thấy tiếng em. Nếu thanh vẫn không nhảy khi em nói, hãy kiểm tra micro hoặc đổi sang Chrome/Safari rồi thử lại.";ready();}},12000);
     ["audio/webm;codecs=opus","audio/webm","audio/mp4","audio/ogg;codecs=opus"].forEach(function(m){if(!spMime&&MediaRecorder.isTypeSupported(m))spMime=m;});
     ready();
   }).catch(micErr);
@@ -349,11 +353,12 @@ function spTick(){
   spPaint();
 }
 function recStart(){
+  try{analyser=null;if(spCtx){spCtx.close();spCtx=null;}}catch(e){}
   spPhase="rec";spStartAt=Date.now();spChunks=[];
   try{
     spRec=new MediaRecorder(spStream,spMime?{mimeType:spMime,audioBitsPerSecond:32000}:{audioBitsPerSecond:32000});
     spRec.ondataavailable=function(ev){if(ev.data&&ev.data.size)spChunks.push(ev.data);};
-    spRec.start(1000);
+    spRec.start();
   }catch(e){spRec=null;}
   spPaint();
 }
@@ -363,7 +368,10 @@ function recStop(){
   var it=spItems[spIdx],secs=Math.round((Date.now()-spStartAt)/1000);
   var fin=function(){
     var blob=new Blob(spChunks,{type:(spRec&&spRec.mimeType)||spMime||"audio/webm"});
-    spRecs.push({id:it.id,part:it.part,question:it.q+(it.pts?" ("+it.pts.join(", ")+")":""),seconds:secs,blob:blob});
+    var bad=blob.size<Math.max(1500,secs*500);
+    if(bad&&(spTry[it.id]||0)<2){spTry[it.id]=(spTry[it.id]||0)+1;spIdx--;spNext();spStartAt=Date.now()-Math.max(0,it.prep-3)*1000;spWarn("Bản ghi vừa rồi gần như không có tiếng. Em kiểm tra micro, nói to hơn và gần micro hơn. Câu này sẽ được ghi lại.");return;}
+    spWarn("");
+    spRecs.push({id:it.id,part:it.part,question:it.q+(it.pts?" ("+it.pts.join(", ")+")":""),seconds:secs,blob:blob,silent:bad});
     spNext();
   };
   if(spRec&&spRec.state!=="inactive"){spRec.onstop=fin;try{spRec.stop();}catch(e){fin();}}else fin();
@@ -390,17 +398,17 @@ function renderUp(){
   box.className="send"+(uploading?"":fail?" fail":" done");
   box.innerHTML=uploading?"Đang gửi "+ok+"/"+spRecs.length+" bản ghi…":fail?"<b>Còn bản ghi chưa gửi được.</b> Bấm Gửi lại. Nếu vẫn lỗi, tải file về và gửi thầy qua Zalo.":"<b>Đã gửi đủ "+spRecs.length+" bản ghi cho thầy.</b>";
   $("btn-spretry").classList.toggle("hidden",!fail);
-  $("btn-toL").disabled=uploading;
+  $("btn-toL").disabled=uploading||(!allSent()&&spFails<3);
 }
 function spUpload(){
   if(uploading)return;uploading=true;
   var queue=[];spRecs.forEach(function(r,i){if(!(upState[i]&&upState[i].state==="ok"))queue.push(i);});
   (function next(){
-    if(!queue.length){uploading=false;renderUp();return;}
+    if(!queue.length){uploading=false;if(!allSent())spFails++;renderUp();return;}
     var i=queue.shift(),r=spRecs[i];upState[i]="sending";renderUp();
     b64(r.blob).then(function(a){
       return postJSON({formType:"a1_speaking",attemptId:attempt,name:student.name,cls:student.cls,test:spTest,
-        rec:{id:r.id,part:r.part,question:r.question,seconds:r.seconds,mime:r.blob.type,ext:extOf(r.blob.type),audio:a}});
+        tech:(r.blob.size/1024).toFixed(1)+"KB"+(r.silent?" · NGHI IM LẶNG":"")+" · "+navigator.userAgent.slice(0,160),rec:{id:r.id,part:r.part,question:r.question,seconds:r.seconds,mime:r.blob.type,ext:extOf(r.blob.type),audio:a}});
     }).then(function(s){upState[i]=s;next();},function(){upState[i]={state:"fail"};next();});
   })();
 }
