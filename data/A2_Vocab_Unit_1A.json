@@ -1,0 +1,246 @@
+{
+  "level": "A2",
+  "topic": "Unit_1A",
+  "title": "Vocabulary Quiz — Unit 1A: I'm from France",
+  "kicker": "Empower A2 · Unit 1A · Review",
+  "subtitle": "Nationalities and the verb be from the lesson",
+  "seconds": 10,
+  "words": [
+    {
+      "w": "French",
+      "vi": "người Pháp",
+      "def": "from France",
+      "sent": "Thomas is from a small town near Paris. He's ___.",
+      "sentA": "French",
+      "coll": "Paris is a ___ city",
+      "collA": "French"
+    },
+    {
+      "w": "Spanish",
+      "vi": "người Tây Ban Nha",
+      "def": "from Spain",
+      "sent": "Carlos is from Madrid. He's ___.",
+      "sentA": "Spanish",
+      "coll": "Barcelona is a ___ city",
+      "collA": "Spanish"
+    },
+    {
+      "w": "Japanese",
+      "vi": "người Nhật",
+      "def": "from Japan",
+      "sent": "Yuki is from Tokyo. She's ___.",
+      "sentA": "Japanese",
+      "coll": "sushi is ___ food",
+      "collA": "Japanese"
+    },
+    {
+      "w": "German",
+      "vi": "người Đức",
+      "def": "from Germany",
+      "sent": "Hans and Eva are from Berlin. They're ___.",
+      "sentA": "German",
+      "coll": "Munich is a ___ city",
+      "collA": "German"
+    },
+    {
+      "w": "Brazilian",
+      "vi": "người Bra-xin",
+      "def": "from Brazil",
+      "sent": "Ana is from Rio de Janeiro. She's ___.",
+      "sentA": "Brazilian",
+      "coll": "São Paulo is a ___ city",
+      "collA": "Brazilian"
+    },
+    {
+      "w": "Russian",
+      "vi": "người Nga",
+      "def": "from Russia",
+      "sent": "Lena is from St Petersburg. She's ___.",
+      "sentA": "Russian",
+      "coll": "Moscow is a ___ city",
+      "collA": "Russian"
+    },
+    {
+      "w": "Argentinian",
+      "vi": "người Ác-hen-ti-na",
+      "def": "from Argentina",
+      "sent": "Lionel Messi is from Rosario. He's ___.",
+      "sentA": "Argentinian",
+      "coll": "Buenos Aires is an ___ city",
+      "collA": "Argentinian"
+    },
+    {
+      "w": "Australian",
+      "vi": "người Úc",
+      "def": "from Australia",
+      "sent": "Eric is from Sydney. He's ___.",
+      "sentA": "Australian",
+      "coll": "Melbourne is an ___ city",
+      "collA": "Australian"
+    },
+    {
+      "w": "Canadian",
+      "vi": "người Ca-na-đa",
+      "def": "from Canada",
+      "sent": "Emma is from Toronto. She's ___.",
+      "sentA": "Canadian",
+      "coll": "Vancouver is a ___ city",
+      "collA": "Canadian"
+    },
+    {
+      "w": "Colombian",
+      "vi": "người Cô-lôm-bi-a",
+      "def": "from Colombia",
+      "sent": "Shakira is a singer from Barranquilla. She's ___.",
+      "sentA": "Colombian",
+      "coll": "Bogotá is a ___ city",
+      "collA": "Colombian"
+    },
+    {
+      "w": "Italian",
+      "vi": "người Ý",
+      "def": "from Italy",
+      "sent": "Marco is from Rome. He's ___.",
+      "sentA": "Italian",
+      "coll": "pizza is ___ food",
+      "collA": "Italian"
+    },
+    {
+      "w": "Mexican",
+      "vi": "người Mê-hi-cô",
+      "def": "from Mexico",
+      "sent": "Diego is from Mexico City. He's ___.",
+      "sentA": "Mexican",
+      "coll": "tacos are ___ food",
+      "collA": "Mexican"
+    },
+    {
+      "w": "American",
+      "vi": "người Mỹ",
+      "def": "from the USA",
+      "sent": "Joe is from New York. He's ___.",
+      "sentA": "American",
+      "coll": "Los Angeles is an ___ city",
+      "collA": "American"
+    },
+    {
+      "w": "Irish",
+      "vi": "người Ai-len",
+      "def": "from Ireland",
+      "sent": "Sean is from Dublin. He's ___.",
+      "sentA": "Irish",
+      "coll": "Dublin is an ___ city",
+      "collA": "Irish"
+    },
+    {
+      "w": "Polish",
+      "vi": "người Ba Lan",
+      "def": "from Poland",
+      "sent": "Roman is from Warsaw. He's ___.",
+      "sentA": "Polish",
+      "coll": "Kraków is a ___ city",
+      "collA": "Polish"
+    },
+    {
+      "w": "Turkish",
+      "vi": "người Thổ Nhĩ Kỳ",
+      "def": "from Turkey",
+      "sent": "Elif is from Istanbul. She's ___.",
+      "sentA": "Turkish",
+      "coll": "Antalya is a ___ city",
+      "collA": "Turkish"
+    },
+    {
+      "w": "British",
+      "vi": "người Anh",
+      "def": "from the UK",
+      "sent": "James is from London. He's ___.",
+      "sentA": "British",
+      "coll": "Manchester is a ___ city",
+      "collA": "British"
+    },
+    {
+      "w": "Chinese",
+      "vi": "người Trung Quốc",
+      "def": "from China",
+      "sent": "Li Wei is from Beijing. He's ___.",
+      "sentA": "Chinese",
+      "coll": "Shanghai is a ___ city",
+      "collA": "Chinese"
+    },
+    {
+      "w": "Thai",
+      "vi": "người Thái Lan",
+      "def": "from Thailand",
+      "sent": "Malee is from Bangkok. She's ___.",
+      "sentA": "Thai",
+      "coll": "pad thai is ___ food",
+      "collA": "Thai"
+    },
+    {
+      "w": "South African",
+      "vi": "người Nam Phi",
+      "def": "from South Africa",
+      "sent": "Trevor Noah is from Johannesburg. He's ___.",
+      "sentA": "South African",
+      "coll": "Cape Town is a ___ city",
+      "collA": "South African"
+    }
+  ],
+  "translate": [
+    {
+      "vi": "Bạn đến từ đâu?",
+      "en": [
+        "Where are you from?",
+        "Where do you come from?",
+        "Where're you from?"
+      ],
+      "word": "Where are you from?"
+    },
+    {
+      "vi": "Tôi đến từ Việt Nam.",
+      "en": [
+        "I'm from Vietnam.",
+        "I am from Vietnam.",
+        "I come from Vietnam.",
+        "I'm from Viet Nam.",
+        "I am from Viet Nam.",
+        "I come from Viet Nam."
+      ],
+      "word": "I'm from …"
+    },
+    {
+      "vi": "Cô ấy không phải là người Pháp.",
+      "en": [
+        "She isn't French.",
+        "She's not French.",
+        "She is not French.",
+        "She isn't from France.",
+        "She's not from France.",
+        "She is not from France."
+      ],
+      "word": "She isn't …"
+    },
+    {
+      "vi": "Họ là người Nhật.",
+      "en": [
+        "They're Japanese.",
+        "They are Japanese.",
+        "They're from Japan.",
+        "They are from Japan.",
+        "They come from Japan."
+      ],
+      "word": "They're …"
+    },
+    {
+      "vi": "Bạn bè của tôi không ở đây.",
+      "en": [
+        "My friends aren't here.",
+        "My friends are not here.",
+        "My friends're not here."
+      ],
+      "word": "aren't"
+    }
+  ],
+  "translate_seconds": 35
+}
