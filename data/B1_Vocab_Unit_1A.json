@@ -1,0 +1,251 @@
+{
+  "level": "B1",
+  "topic": "Unit_1A",
+  "title": "Vocabulary Quiz — Unit 1A: Do you play any sports?",
+  "kicker": "Empower B1 · Unit 1A · Review",
+  "subtitle": "Common adjectives, words for small talk and questions from the lesson",
+  "seconds": 10,
+  "words": [
+    {
+      "w": "delicious",
+      "vi": "rất ngon (đồ ăn)",
+      "def": "very good to eat",
+      "sent": "The pizza is ___. Can I have some more?",
+      "sentA": "delicious",
+      "coll": "a ___ meal",
+      "collA": "delicious"
+    },
+    {
+      "w": "ugly",
+      "vi": "xấu xí",
+      "def": "not nice to look at; the opposite of beautiful",
+      "sent": "That grey building is really ___. Nobody likes looking at it.",
+      "sentA": "ugly",
+      "coll": "an ___ building",
+      "collA": "ugly"
+    },
+    {
+      "w": "serious",
+      "vi": "nghiêm trọng; nghiêm túc",
+      "def": "bad or dangerous, when we talk about a problem",
+      "sent": "He arrived two hours late. Perhaps he had a ___ problem with his car.",
+      "sentA": "serious",
+      "coll": "a ___ accident",
+      "collA": "serious"
+    },
+    {
+      "w": "rude",
+      "vi": "bất lịch sự, thô lỗ",
+      "def": "not polite",
+      "sent": "It's very ___ to arrive so late and not say sorry.",
+      "sentA": "rude",
+      "coll": "be ___ to the waiter",
+      "collA": "rude"
+    },
+    {
+      "w": "all right",
+      "vi": "tạm ổn, cũng được",
+      "def": "OK, but not very good",
+      "sent": "The party was ___, but it wasn't really special.",
+      "sentA": "all right",
+      "coll": "feel ___ after being ill",
+      "collA": "all right"
+    },
+    {
+      "w": "silly",
+      "vi": "ngớ ngẩn, ngốc nghếch",
+      "def": "a little stupid; not serious",
+      "sent": "Adults don't usually play this ___ children's game.",
+      "sentA": "silly",
+      "coll": "make a ___ mistake",
+      "collA": "silly"
+    },
+    {
+      "w": "boring",
+      "vi": "nhàm chán",
+      "def": "not interesting",
+      "sent": "The film was so ___ that I fell asleep.",
+      "sentA": "boring",
+      "coll": "a long and ___ lesson",
+      "collA": "boring"
+    },
+    {
+      "w": "strange",
+      "vi": "kỳ lạ, lạ lùng",
+      "def": "not normal; unusual",
+      "sent": "I heard a ___ noise in the night, but I don't know what it was.",
+      "sentA": "strange",
+      "coll": "a ___ noise",
+      "collA": "strange"
+    },
+    {
+      "w": "gorgeous",
+      "vi": "tuyệt đẹp, lộng lẫy",
+      "def": "very, very beautiful",
+      "sent": "She looked ___ in her long red wedding dress.",
+      "sentA": "gorgeous",
+      "coll": "a ___ wedding dress",
+      "collA": "gorgeous"
+    },
+    {
+      "w": "lovely",
+      "vi": "dễ thương, dễ chịu",
+      "def": "very nice and friendly, or very pleasant",
+      "sent": "Thank you for a ___ evening. You were so kind to us.",
+      "sentA": "lovely",
+      "coll": "have a ___ time together",
+      "collA": "lovely"
+    },
+    {
+      "w": "amazing",
+      "vi": "đáng kinh ngạc",
+      "def": "very surprising, in a good way",
+      "sent": "It's ___ that she can speak seven languages!",
+      "sentA": "amazing",
+      "coll": "an ___ fact",
+      "collA": "amazing"
+    },
+    {
+      "w": "awful",
+      "vi": "rất tệ, dở tệ",
+      "def": "very bad",
+      "sent": "The weather is ___ today. It's cold, wet and windy.",
+      "sentA": "awful",
+      "coll": "___ weather",
+      "collA": "awful"
+    },
+    {
+      "w": "perfect",
+      "vi": "hoàn hảo",
+      "def": "as good as possible, with nothing wrong",
+      "sent": "Your test has no mistakes at all. It's ___!",
+      "sentA": "perfect",
+      "coll": "speak ___ English",
+      "collA": "perfect"
+    },
+    {
+      "w": "small talk",
+      "vi": "chuyện phiếm, chuyện xã giao",
+      "def": "friendly conversation about things that are not very important",
+      "sent": "At parties I make ___ about the weather or the food.",
+      "sentA": "small talk",
+      "coll": "make ___ with new people",
+      "collA": "small talk"
+    },
+    {
+      "w": "relationship",
+      "vi": "mối quan hệ",
+      "def": "the way two people feel about each other and get on together",
+      "sent": "I have a very good ___ with my brother. We talk every day.",
+      "sentA": "relationship",
+      "coll": "a close ___ with your family",
+      "collA": "relationship"
+    },
+    {
+      "w": "topic",
+      "vi": "chủ đề",
+      "def": "a subject that people talk or write about",
+      "sent": "Money is not a good ___ of conversation with new people.",
+      "sentA": "topic",
+      "coll": "a ___ of conversation",
+      "collA": "topic"
+    },
+    {
+      "w": "hobby",
+      "vi": "sở thích (việc làm lúc rảnh)",
+      "def": "something you like doing in your free time",
+      "sent": "Do you have a ___? — Yes, I take photos at weekends.",
+      "sentA": "hobby",
+      "coll": "have an unusual ___",
+      "collA": "hobby"
+    },
+    {
+      "w": "neighbour",
+      "vi": "người hàng xóm",
+      "def": "a person who lives next to you or near you",
+      "sent": "I'm Ana's ___. I live in the house next door.",
+      "sentA": "neighbour",
+      "coll": "a next-door ___",
+      "collA": "neighbour"
+    },
+    {
+      "w": "rent",
+      "vi": "tiền thuê nhà",
+      "def": "money you pay every month to live in someone's house or flat",
+      "sent": "How much ___ do you pay for your flat?",
+      "sentA": "rent",
+      "coll": "pay the ___ every month",
+      "collA": "rent"
+    },
+    {
+      "w": "earn",
+      "vi": "kiếm được (tiền từ công việc)",
+      "def": "to get money for the work you do",
+      "sent": "How much does a doctor ___ in your country?",
+      "sentA": "earn",
+      "coll": "___ a lot of money",
+      "collA": "earn"
+    }
+  ],
+  "translate": [
+    {
+      "vi": "(Hỏi một người mới quen) Bạn làm nghề gì?",
+      "en": [
+        "What do you do?",
+        "What do you do for a living?",
+        "What's your job?",
+        "What is your job?",
+        "What job do you do?"
+      ],
+      "word": "What do you do?"
+    },
+    {
+      "vi": "(Bạn của em vừa đi xem phim) Bộ phim như thế nào?",
+      "en": [
+        "What was the film like?",
+        "What was the movie like?",
+        "How was the film?",
+        "How was the movie?",
+        "What was that film like?",
+        "What was that movie like?"
+      ],
+      "word": "What was … like?"
+    },
+    {
+      "vi": "Bạn thích loại nhạc nào?",
+      "en": [
+        "What kind of music do you like?",
+        "What type of music do you like?",
+        "What sort of music do you like?",
+        "Which kind of music do you like?",
+        "What kinds of music do you like?",
+        "What music do you like?",
+        "Which type of music do you like?"
+      ],
+      "word": "What kind of …?"
+    },
+    {
+      "vi": "(Nói về quá khứ) Bạn có lớn lên ở khu này không?",
+      "en": [
+        "Did you grow up in this area?",
+        "Did you grow up around here?",
+        "Did you grow up here?",
+        "Did you grow up in this neighbourhood?",
+        "Did you grow up in this neighborhood?"
+      ],
+      "word": "Did you grow up …?"
+    },
+    {
+      "vi": "Bạn trả bao nhiêu tiền thuê nhà?",
+      "en": [
+        "How much rent do you pay?",
+        "How much do you pay for rent?",
+        "How much do you pay in rent?",
+        "How much is your rent?",
+        "How much rent are you paying?"
+      ],
+      "word": "How much rent …?"
+    }
+  ],
+  "translate_seconds": 35
+}
