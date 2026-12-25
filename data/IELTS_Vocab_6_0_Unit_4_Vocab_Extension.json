@@ -1,0 +1,267 @@
+{
+ "level": "IELTS",
+ "topic": "6_0_Unit_4_Vocab_Extension",
+ "title": "Vocabulary Quiz — Unit 4 Vocabulary Extension: The media",
+ "kicker": "IELTS 6.0 · Unit 4 · Vocabulary Extension",
+ "subtitle": "Words and phrases about news, TV and newspapers + 5 câu dịch Việt → Anh",
+ "seconds": 10,
+ "words": [
+  {
+   "w": "advertisement",
+   "vi": "mẩu quảng cáo",
+   "def": "a picture, short film or song that tries to make you buy something",
+   "sent": "I saw an ___ for a new phone at the bus stop this morning.",
+   "sentA": "advertisement",
+   "coll": "put an ___ in the newspaper",
+   "collA": "advertisement"
+  },
+  {
+   "w": "advertising",
+   "vi": "ngành quảng cáo, việc quảng cáo",
+   "def": "the business of trying to persuade people to buy things",
+   "sent": "She works in ___ and helps companies sell their products.",
+   "sentA": "advertising",
+   "coll": "an ___ agency",
+   "collA": "advertising"
+  },
+  {
+   "w": "be in the news",
+   "vi": "được đưa tin, xuất hiện trên bản tin",
+   "def": "to be talked about in news reports",
+   "sent": "That singer always seems to ___ because of her private life.",
+   "sentA": "be in the news",
+   "coll": "be ___ the news",
+   "collA": "in"
+  },
+  {
+   "w": "broadcast the news",
+   "vi": "phát sóng bản tin",
+   "def": "to send out news reports on TV or radio",
+   "sent": "Most radio stations ___ every hour.",
+   "sentA": "broadcast the news",
+   "coll": "___ the news on the radio",
+   "collA": "broadcast"
+  },
+  {
+   "w": "current affairs documentary",
+   "vi": "phim tài liệu thời sự",
+   "def": "a factual TV programme about political or social events happening now",
+   "sent": "Last night I watched a ___ about the economy.",
+   "sentA": "current affairs documentary",
+   "coll": "a current ___ documentary",
+   "collA": "affairs"
+  },
+  {
+   "w": "entertainment",
+   "vi": "sự giải trí, chương trình giải trí",
+   "def": "shows, films and other things people enjoy watching or doing",
+   "sent": "Many people use the Internet for ___, for example films and games.",
+   "sentA": "entertainment",
+   "coll": "live ___",
+   "collA": "entertainment"
+  },
+  {
+   "w": "headlines",
+   "vi": "các tin chính, tít báo",
+   "def": "the main stories in the news",
+   "sent": "I don't read whole articles; I just look at the ___.",
+   "sentA": "headlines",
+   "coll": "hit the ___",
+   "collA": "headlines"
+  },
+  {
+   "w": "interview a politician",
+   "vi": "phỏng vấn một chính trị gia",
+   "def": "to ask someone in government questions for a programme or article",
+   "sent": "The journalist will ___ about the new tax law and ask him some hard questions.",
+   "sentA": "interview a politician",
+   "coll": "___ a politician on live TV",
+   "collA": "interview"
+  },
+  {
+   "w": "investigate a crime",
+   "vi": "điều tra một vụ án",
+   "def": "to try to find out who did something illegal",
+   "sent": "Police officers and some journalists ___ to find out who did it.",
+   "sentA": "investigate a crime",
+   "coll": "detectives ___ a crime for months to find out who did it",
+   "collA": "investigate"
+  },
+  {
+   "w": "local newspaper",
+   "vi": "báo địa phương",
+   "def": "a paper with stories mainly about one town or area",
+   "sent": "Our ___ only has stories about this town.",
+   "sentA": "local newspaper",
+   "coll": "a ___ newspaper for one town",
+   "collA": "local"
+  },
+  {
+   "w": "national newspaper",
+   "vi": "báo toàn quốc",
+   "def": "a paper that is sold in every part of a country",
+   "sent": "A ___ is sold in every part of the country.",
+   "sentA": "national newspaper",
+   "coll": "a ___ newspaper for the whole country",
+   "collA": "national"
+  },
+  {
+   "w": "publish a story",
+   "vi": "đăng một câu chuyện, một bài báo",
+   "def": "to print an article in a paper or magazine",
+   "sent": "The magazine decided to ___ about her life in its next issue.",
+   "sentA": "publish a story",
+   "coll": "___ a story in a magazine",
+   "collA": "publish"
+  },
+  {
+   "w": "radio station",
+   "vi": "đài phát thanh",
+   "def": "a company that sends out programmes you listen to",
+   "sent": "I listen to this ___ in the car because it plays music all day.",
+   "sentA": "radio station",
+   "coll": "a ___ station that you listen to",
+   "collA": "radio"
+  },
+  {
+   "w": "reality show",
+   "vi": "chương trình truyền hình thực tế",
+   "def": "a TV programme that films ordinary people, not actors",
+   "sent": "In this ___, twelve ordinary people, not actors, live together in one house.",
+   "sentA": "reality show",
+   "coll": "a ___ show with ordinary people",
+   "collA": "reality"
+  },
+  {
+   "w": "report an accident",
+   "vi": "đưa tin về một vụ tai nạn",
+   "def": "to give information in the news about a crash or similar event",
+   "sent": "Journalists went to the motorway to ___ in which two cars crashed.",
+   "sentA": "report an accident",
+   "coll": "___ an accident on the news",
+   "collA": "report"
+  },
+  {
+   "w": "satellite TV",
+   "vi": "truyền hình vệ tinh",
+   "def": "programmes sent to your home by a machine in space",
+   "sent": "We put a dish on the roof so that we can watch ___.",
+   "sentA": "satellite TV",
+   "coll": "___ TV from space",
+   "collA": "satellite"
+  },
+  {
+   "w": "television audience",
+   "vi": "khán giả truyền hình",
+   "def": "all the people who watch a programme",
+   "sent": "The final match had a ___ of ten million people.",
+   "sentA": "television audience",
+   "coll": "a television ___ of ten million people",
+   "collA": "audience"
+  },
+  {
+   "w": "television channel",
+   "vi": "kênh truyền hình",
+   "def": "one company's group of programmes, for example VTV3",
+   "sent": "This ___ shows only sport, 24 hours a day.",
+   "sentA": "television channel",
+   "coll": "change to another television ___",
+   "collA": "channel"
+  },
+  {
+   "w": "television series",
+   "vi": "phim/chương trình truyền hình nhiều tập",
+   "def": "a set of programmes with the same characters or subject",
+   "sent": "I have watched all ten parts of this ___ with the same actors.",
+   "sentA": "television series",
+   "coll": "a ten-part television ___",
+   "collA": "series"
+  },
+  {
+   "w": "the latest news",
+   "vi": "tin tức mới nhất",
+   "def": "the most recent things that journalists tell us about",
+   "sent": "Have you heard ___ about the storm?",
+   "sentA": "the latest news",
+   "coll": "the ___ news",
+   "collA": "latest"
+  }
+ ],
+ "translate": [
+  {
+   "vi": "Tôi dùng Internet để đọc tin tức mới nhất.",
+   "en": [
+    "I use the Internet to read the latest news",
+    "I use the Internet for reading the latest news",
+    "I use the Internet to get the latest news",
+    "I use the Internet to check the latest news"
+   ],
+   "word": "the latest news"
+  },
+  {
+   "vi": "Tờ báo địa phương đã đăng một câu chuyện về trường tôi.",
+   "en": [
+    "The local newspaper published a story about my school",
+    "The local newspaper published a story about our school",
+    "The local newspaper has published a story about my school",
+    "The local newspaper has published a story about our school",
+    "Our local newspaper published a story about my school",
+    "Our local newspaper published a story about our school",
+    "Our local newspaper has published a story about my school",
+    "Our local newspaper has published a story about our school",
+    "A local newspaper published a story about my school",
+    "A local newspaper published a story about our school",
+    "A local newspaper has published a story about my school",
+    "A local newspaper has published a story about our school"
+   ],
+   "word": "publish a story"
+  },
+  {
+   "vi": "Các đài phát thanh phát sóng bản tin mỗi giờ.",
+   "en": [
+    "Radio stations broadcast the news every hour",
+    "Radio stations broadcast the news each hour",
+    "Radio stations broadcast the news hourly",
+    "The radio stations broadcast the news every hour",
+    "The radio stations broadcast the news each hour",
+    "The radio stations broadcast the news hourly"
+   ],
+   "word": "broadcast the news"
+  },
+  {
+   "vi": "Nhiều người xem chương trình truyền hình thực tế để giải trí.",
+   "en": [
+    "Many people watch reality shows for entertainment",
+    "Many people watch reality TV shows for entertainment",
+    "A lot of people watch reality shows for entertainment",
+    "A lot of people watch reality TV shows for entertainment",
+    "Lots of people watch reality shows for entertainment",
+    "Lots of people watch reality TV shows for entertainment"
+   ],
+   "word": "entertainment"
+  },
+  {
+   "vi": "Người nổi tiếng thường xuyên được đưa tin. (dùng: news)",
+   "en": [
+    "Famous people are often in the news",
+    "Famous people are usually in the news",
+    "Famous people are frequently in the news",
+    "Famous people are regularly in the news",
+    "Celebrities are often in the news",
+    "Celebrities are usually in the news",
+    "Celebrities are frequently in the news",
+    "Celebrities are regularly in the news",
+    "Famous people often are in the news",
+    "Famous people usually are in the news",
+    "Famous people frequently are in the news",
+    "Famous people regularly are in the news",
+    "Celebrities often are in the news",
+    "Celebrities usually are in the news",
+    "Celebrities frequently are in the news",
+    "Celebrities regularly are in the news"
+   ],
+   "word": "be in the news"
+  }
+ ],
+ "translate_seconds": 35
+}
