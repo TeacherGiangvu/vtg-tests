@@ -1,0 +1,241 @@
+{
+  "level": "A2",
+  "topic": "Unit_1B",
+  "title": "Vocabulary Quiz — Unit 1B: She's a lovely person",
+  "kicker": "Empower A2 · Unit 1B · Review",
+  "subtitle": "Adjectives about people and the verb be from the lesson",
+  "seconds": 10,
+  "words": [
+    {
+      "w": "kind",
+      "vi": "tốt bụng, hay giúp người khác",
+      "def": "nice to other people and happy to help them",
+      "sent": "My grandmother is very ___. She always helps her neighbours.",
+      "sentA": "kind",
+      "coll": "a ___ person who helps everyone",
+      "collA": "kind"
+    },
+    {
+      "w": "friendly",
+      "vi": "thân thiện, dễ gần",
+      "def": "happy to talk to people and easy to like",
+      "sent": "Our new neighbour is very ___. She talks to everyone and is easy to like.",
+      "sentA": "friendly",
+      "coll": "___ to new students",
+      "collA": "friendly"
+    },
+    {
+      "w": "quiet",
+      "vi": "ít nói, trầm",
+      "def": "not talking very much",
+      "sent": "Lan doesn't talk much in class. She's very ___.",
+      "sentA": "quiet",
+      "coll": "a ___ person who doesn't talk much",
+      "collA": "quiet"
+    },
+    {
+      "w": "popular",
+      "vi": "được nhiều người yêu thích",
+      "def": "liked by a lot of people",
+      "sent": "All the students like Mr Nam. He's very ___ with his students.",
+      "sentA": "popular",
+      "coll": "___ with his students",
+      "collA": "popular"
+    },
+    {
+      "w": "well-known",
+      "vi": "nổi tiếng, được nhiều người biết đến",
+      "def": "known by a lot of people",
+      "sent": "Everyone in Vietnam knows her name. She's a ___ singer.",
+      "sentA": "well-known",
+      "coll": "a ___ actor (= famous)",
+      "collA": "well-known"
+    },
+    {
+      "w": "warm",
+      "vi": "ấm (thời tiết); ấm áp (tính cách)",
+      "def": "friendly and kind, so you feel good with them",
+      "sent": "It's 30 degrees and sunny. It's very ___ today.",
+      "sentA": "warm",
+      "coll": "a ___ person (kind and friendly)",
+      "collA": "warm"
+    },
+    {
+      "w": "cool",
+      "vi": "tuyệt, ngầu (nói về người)",
+      "def": "very good and nice to be with (an informal word)",
+      "sent": "Joe is a really ___ guy. Everyone wants to hang out with him.",
+      "sentA": "cool",
+      "coll": "a ___ guy (informal)",
+      "collA": "cool"
+    },
+    {
+      "w": "brilliant",
+      "vi": "xuất sắc, cực giỏi",
+      "def": "very, very good at something",
+      "sent": "She's a ___ student. She gets 10 out of 10 in every test.",
+      "sentA": "brilliant",
+      "coll": "a ___ idea",
+      "collA": "brilliant"
+    },
+    {
+      "w": "terrible",
+      "vi": "tồi tệ, kinh khủng",
+      "def": "very bad",
+      "sent": "It's wet and cold today. The weather is ___.",
+      "sentA": "terrible",
+      "coll": "___ weather",
+      "collA": "terrible"
+    },
+    {
+      "w": "old",
+      "vi": "cũ, già",
+      "def": "not new; from a long time ago",
+      "sent": "My phone is ten years ___. I want a new one.",
+      "sentA": "old",
+      "coll": "an ___ car (not new)",
+      "collA": "old"
+    },
+    {
+      "w": "modern",
+      "vi": "hiện đại",
+      "def": "new and using new ideas",
+      "sent": "The city has a lot of new, ___ buildings made of glass.",
+      "sentA": "modern",
+      "coll": "a ___ building (not old)",
+      "collA": "modern"
+    },
+    {
+      "w": "poor",
+      "vi": "nghèo",
+      "def": "with very little money",
+      "sent": "The family is very ___. They don't have money for food.",
+      "sentA": "poor",
+      "coll": "a ___ family (no money)",
+      "collA": "poor"
+    },
+    {
+      "w": "rich",
+      "vi": "giàu",
+      "def": "with a lot of money",
+      "sent": "He has five big houses and three cars. He's very ___.",
+      "sentA": "rich",
+      "coll": "a ___ businessman",
+      "collA": "rich"
+    },
+    {
+      "w": "cousin",
+      "vi": "anh/chị/em họ",
+      "def": "the child of your aunt or uncle",
+      "sent": "Tom's mother and my mother are sisters, so Tom is my ___.",
+      "sentA": "cousin",
+      "coll": "my ___ (my aunt's son)",
+      "collA": "cousin"
+    },
+    {
+      "w": "colleague",
+      "vi": "đồng nghiệp",
+      "def": "a person you work with",
+      "sent": "Mai and I work in the same office. She's my ___.",
+      "sentA": "colleague",
+      "coll": "a ___ from work",
+      "collA": "colleague"
+    },
+    {
+      "w": "married",
+      "vi": "đã kết hôn",
+      "def": "having a husband or a wife",
+      "sent": "Are Mia and Diego ___? — Yes, they are. They have two children.",
+      "sentA": "married",
+      "coll": "get ___ (to a husband or wife)",
+      "collA": "married"
+    },
+    {
+      "w": "quite",
+      "vi": "khá, tương đối",
+      "def": "a little, but not very",
+      "sent": "My phone isn't very old, but it's ___ old — four years.",
+      "sentA": "quite",
+      "coll": "___ old (a little old)",
+      "collA": "quite"
+    },
+    {
+      "w": "together",
+      "vi": "cùng nhau",
+      "def": "with another person or other people",
+      "sent": "Hoa and I are teachers. We work ___ in the same school.",
+      "sentA": "together",
+      "coll": "work ___ (with each other)",
+      "collA": "together"
+    },
+    {
+      "w": "guy",
+      "vi": "anh chàng, gã (cách nói thân mật)",
+      "def": "a man (an informal word)",
+      "sent": "My brother is a cool ___. Everyone likes him.",
+      "sentA": "guy",
+      "coll": "a nice ___ (= man, informal)",
+      "collA": "guy"
+    },
+    {
+      "w": "photo",
+      "vi": "bức ảnh",
+      "def": "a picture you take with a camera or phone",
+      "sent": "This is a ___ of me and my friend on the beach.",
+      "sentA": "photo",
+      "coll": "take a ___",
+      "collA": "photo"
+    }
+  ],
+  "translate": [
+    {
+      "vi": "Anh ấy rất thân thiện.",
+      "en": [
+        "He's very friendly.",
+        "He is very friendly.",
+        "He's really friendly.",
+        "He is really friendly."
+      ],
+      "word": "friendly"
+    },
+    {
+      "vi": "Cô ấy đến từ Ba Lan phải không?",
+      "en": [
+        "Is she from Poland?",
+        "Does she come from Poland?",
+        "Is she Polish?"
+      ],
+      "word": "Is she …?"
+    },
+    {
+      "vi": "Họ đã kết hôn chưa?",
+      "en": [
+        "Are they married?"
+      ],
+      "word": "Are they …?"
+    },
+    {
+      "vi": "Cô ấy là một người tốt bụng.",
+      "en": [
+        "She's a kind person.",
+        "She is a kind person.",
+        "She's kind.",
+        "She is kind."
+      ],
+      "word": "kind"
+    },
+    {
+      "vi": "Đồng nghiệp của tôi rất ít nói.",
+      "en": [
+        "My colleague is very quiet.",
+        "My colleague's very quiet.",
+        "My colleague is really quiet.",
+        "My colleague's really quiet.",
+        "My colleagues are very quiet.",
+        "My colleagues are really quiet."
+      ],
+      "word": "quiet"
+    }
+  ],
+  "translate_seconds": 35
+}
