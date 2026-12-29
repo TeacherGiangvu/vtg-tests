@@ -8,43 +8,43 @@
   "words": [
     {
       "w": "delicious",
-      "vi": "rất ngon (đồ ăn)",
+      "vi": "rất ngon",
       "def": "very good to eat",
       "sent": "The pizza is ___. Can I have some more?",
       "sentA": "delicious",
-      "coll": "a ___ meal",
+      "coll": "a ___ (d…) meal",
       "collA": "delicious"
     },
     {
       "w": "ugly",
-      "vi": "xấu xí",
+      "vi": "xấu",
       "def": "not nice to look at; the opposite of beautiful",
-      "sent": "That grey building is really ___. Nobody likes looking at it.",
+      "sent": "Some people say the grey building is ___, but I think it's beautiful.",
       "sentA": "ugly",
-      "coll": "an ___ building",
+      "coll": "beautiful or ___?",
       "collA": "ugly"
     },
     {
       "w": "serious",
-      "vi": "nghiêm trọng; nghiêm túc",
-      "def": "bad or dangerous, when we talk about a problem",
-      "sent": "He arrived two hours late. Perhaps he had a ___ problem with his car.",
+      "vi": "nghiêm trọng, nghiêm túc",
+      "def": "bad or dangerous (a problem); or not laughing or joking (a person)",
+      "sent": "The doctor says it isn't ___. You can go home today.",
       "sentA": "serious",
-      "coll": "a ___ accident",
+      "coll": "a ___ student who works very hard",
       "collA": "serious"
     },
     {
       "w": "rude",
-      "vi": "bất lịch sự, thô lỗ",
+      "vi": "bất lịch sự",
       "def": "not polite",
       "sent": "It's very ___ to arrive so late and not say sorry.",
       "sentA": "rude",
-      "coll": "be ___ to the waiter",
+      "coll": "be ___ and never say 'please'",
       "collA": "rude"
     },
     {
       "w": "all right",
-      "vi": "tạm ổn, cũng được",
+      "vi": "được, tạm ổn",
       "def": "OK, but not very good",
       "sent": "The party was ___, but it wasn't really special.",
       "sentA": "all right",
@@ -53,47 +53,47 @@
     },
     {
       "w": "silly",
-      "vi": "ngớ ngẩn, ngốc nghếch",
+      "vi": "ngớ ngẩn",
       "def": "a little stupid; not serious",
       "sent": "Adults don't usually play this ___ children's game.",
       "sentA": "silly",
-      "coll": "make a ___ mistake",
+      "coll": "wear a ___ hat to make children laugh",
       "collA": "silly"
     },
     {
       "w": "boring",
-      "vi": "nhàm chán",
+      "vi": "buồn chán",
       "def": "not interesting",
       "sent": "The film was so ___ that I fell asleep.",
       "sentA": "boring",
-      "coll": "a long and ___ lesson",
+      "coll": "a ___ lesson that makes you sleepy",
       "collA": "boring"
     },
     {
       "w": "strange",
-      "vi": "kỳ lạ, lạ lùng",
+      "vi": "kỳ lạ",
       "def": "not normal; unusual",
-      "sent": "I heard a ___ noise in the night, but I don't know what it was.",
+      "sent": "It's very ___: my keys were on the table a minute ago, but now they aren't there.",
       "sentA": "strange",
-      "coll": "a ___ noise",
+      "coll": "a ___ noise — nobody knows what it is",
       "collA": "strange"
     },
     {
       "w": "gorgeous",
-      "vi": "tuyệt đẹp, lộng lẫy",
+      "vi": "tuyệt đẹp",
       "def": "very, very beautiful",
-      "sent": "She looked ___ in her long red wedding dress.",
+      "sent": "She looked ___ (g…) in her long red wedding dress.",
       "sentA": "gorgeous",
-      "coll": "a ___ wedding dress",
+      "coll": "a ___ (g…) wedding dress",
       "collA": "gorgeous"
     },
     {
       "w": "lovely",
-      "vi": "dễ thương, dễ chịu",
+      "vi": "đáng yêu, dễ chịu",
       "def": "very nice and friendly, or very pleasant",
       "sent": "Thank you for a ___ evening. You were so kind to us.",
       "sentA": "lovely",
-      "coll": "have a ___ time together",
+      "coll": "have a ___ time and feel happy",
       "collA": "lovely"
     },
     {
@@ -102,16 +102,16 @@
       "def": "very surprising, in a good way",
       "sent": "It's ___ that she can speak seven languages!",
       "sentA": "amazing",
-      "coll": "an ___ fact",
+      "coll": "an ___ singer with a fantastic voice",
       "collA": "amazing"
     },
     {
       "w": "awful",
-      "vi": "rất tệ, dở tệ",
-      "def": "very bad",
-      "sent": "The weather is ___ today. It's cold, wet and windy.",
+      "vi": "rất tệ",
+      "def": "very bad (a…)",
+      "sent": "We had an ___ holiday. It rained every day and the hotel was dirty.",
       "sentA": "awful",
-      "coll": "___ weather",
+      "coll": "an ___ headache all day",
       "collA": "awful"
     },
     {
@@ -120,12 +120,12 @@
       "def": "as good as possible, with nothing wrong",
       "sent": "Your test has no mistakes at all. It's ___!",
       "sentA": "perfect",
-      "coll": "speak ___ English",
+      "coll": "get 100% — a ___ score",
       "collA": "perfect"
     },
     {
       "w": "small talk",
-      "vi": "chuyện phiếm, chuyện xã giao",
+      "vi": "chuyện xã giao",
       "def": "friendly conversation about things that are not very important",
       "sent": "At parties I make ___ about the weather or the food.",
       "sentA": "small talk",
@@ -151,22 +151,22 @@
       "collA": "topic"
     },
     {
-      "w": "hobby",
-      "vi": "sở thích (việc làm lúc rảnh)",
-      "def": "something you like doing in your free time",
-      "sent": "Do you have a ___? — Yes, I take photos at weekends.",
-      "sentA": "hobby",
-      "coll": "have an unusual ___",
-      "collA": "hobby"
+      "w": "horrible",
+      "vi": "kinh khủng",
+      "def": "very bad or unpleasant (h…)",
+      "sent": "It was a ___ day: I lost my phone, my bag and my keys.",
+      "sentA": "horrible",
+      "coll": "a ___ (h…) smell in the kitchen",
+      "collA": "horrible"
     },
     {
-      "w": "neighbour",
-      "vi": "người hàng xóm",
-      "def": "a person who lives next to you or near you",
-      "sent": "I'm Ana's ___. I live in the house next door.",
-      "sentA": "neighbour",
-      "coll": "a next-door ___",
-      "collA": "neighbour"
+      "w": "argument",
+      "vi": "cuộc cãi nhau",
+      "def": "an angry talk between people who do not agree",
+      "sent": "They had an ___ about money and didn't speak for two days.",
+      "sentA": "argument",
+      "coll": "start an ___ with someone",
+      "collA": "argument"
     },
     {
       "w": "rent",
@@ -179,7 +179,7 @@
     },
     {
       "w": "earn",
-      "vi": "kiếm được (tiền từ công việc)",
+      "vi": "kiếm (tiền)",
       "def": "to get money for the work you do",
       "sent": "How much does a doctor ___ in your country?",
       "sentA": "earn",
