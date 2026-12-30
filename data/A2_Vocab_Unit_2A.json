@@ -1,0 +1,243 @@
+{
+  "level": "A2",
+  "topic": "Unit_2A",
+  "title": "Vocabulary Quiz — Unit 2A: She loves her job",
+  "kicker": "Empower A2 · Unit 2A · Review",
+  "subtitle": "Jobs and the present simple from the lesson",
+  "seconds": 10,
+  "words": [
+    {
+      "w": "taxi driver",
+      "vi": "tài xế taxi",
+      "def": "a person who takes people from place to place in a car for money",
+      "sent": "We don't have a car, so we call a ___.",
+      "sentA": "taxi driver",
+      "coll": "a ___ with a yellow car",
+      "collA": "taxi driver"
+    },
+    {
+      "w": "engineer",
+      "vi": "kỹ sư",
+      "def": "a person who plans and builds roads, bridges or machines",
+      "sent": "My brother is an ___. He builds bridges.",
+      "sentA": "engineer",
+      "coll": "an ___ who builds bridges",
+      "collA": "engineer"
+    },
+    {
+      "w": "police officer",
+      "vi": "cảnh sát",
+      "def": "a person who catches criminals and keeps people safe",
+      "sent": "There's a thief in the shop! Call a ___!",
+      "sentA": "police officer",
+      "coll": "a ___ who catches a thief",
+      "collA": "police officer"
+    },
+    {
+      "w": "shop assistant",
+      "vi": "nhân viên bán hàng",
+      "def": "a person who helps you when you want to buy things",
+      "sent": "I ask the ___ for a bigger T-shirt.",
+      "sentA": "shop assistant",
+      "coll": "a ___ in a clothes shop",
+      "collA": "shop assistant"
+    },
+    {
+      "w": "pilot",
+      "vi": "phi công",
+      "def": "a person who flies planes",
+      "sent": "A ___ flies people from one country to another.",
+      "sentA": "pilot",
+      "coll": "the ___ of a plane",
+      "collA": "pilot"
+    },
+    {
+      "w": "dentist",
+      "vi": "nha sĩ",
+      "def": "a person who looks after your teeth",
+      "sent": "I have a problem with my teeth, so I see a ___.",
+      "sentA": "dentist",
+      "coll": "see the ___ about your teeth",
+      "collA": "dentist"
+    },
+    {
+      "w": "cleaner",
+      "vi": "nhân viên dọn vệ sinh",
+      "def": "a person who makes offices or houses clean",
+      "sent": "The ___ washes the floors in our office every evening.",
+      "sentA": "cleaner",
+      "coll": "an office ___ who washes the floors",
+      "collA": "cleaner"
+    },
+    {
+      "w": "photographer",
+      "vi": "nhiếp ảnh gia",
+      "def": "a person who takes pictures with a camera",
+      "sent": "She works as a ___. She takes pictures for a newspaper.",
+      "sentA": "photographer",
+      "coll": "a wedding ___ with two cameras",
+      "collA": "photographer"
+    },
+    {
+      "w": "nurse",
+      "vi": "y tá",
+      "def": "a person who looks after ill people in a hospital",
+      "sent": "My sister is a ___. She looks after people in a hospital.",
+      "sentA": "nurse",
+      "coll": "a hospital ___ who gives people medicine",
+      "collA": "nurse"
+    },
+    {
+      "w": "farmer",
+      "vi": "nông dân",
+      "def": "a person who works outside with animals or plants in the countryside",
+      "sent": "The ___ gets up early to feed his cows.",
+      "sentA": "farmer",
+      "coll": "a ___ with fifty cows",
+      "collA": "farmer"
+    },
+    {
+      "w": "chef",
+      "vi": "đầu bếp",
+      "def": "a person who cooks food in a restaurant",
+      "sent": "The ___ cooks amazing food in this restaurant.",
+      "sentA": "chef",
+      "coll": "the ___ in a restaurant kitchen",
+      "collA": "chef"
+    },
+    {
+      "w": "businesswoman",
+      "vi": "nữ doanh nhân",
+      "def": "a woman who has or works for a company",
+      "sent": "She's a rich ___. She has three companies.",
+      "sentA": "businesswoman",
+      "coll": "a ___ with her own company",
+      "collA": "businesswoman"
+    },
+    {
+      "w": "receptionist",
+      "vi": "nhân viên lễ tân",
+      "def": "the first person you meet when you come to a hotel",
+      "sent": "The ___ at the hotel desk says hello and gives us our key.",
+      "sentA": "receptionist",
+      "coll": "a hotel ___ at the front desk",
+      "collA": "receptionist"
+    },
+    {
+      "w": "manager",
+      "vi": "quản lý",
+      "def": "the person who is the boss of a shop, bank or team",
+      "sent": "I'm the boss here. I'm the ___ of this supermarket.",
+      "sentA": "manager",
+      "coll": "the ___ of the supermarket, the boss",
+      "collA": "manager"
+    },
+    {
+      "w": "actor",
+      "vi": "diễn viên",
+      "def": "a person who plays people in films and plays",
+      "sent": "Tom Cruise is a famous American ___.",
+      "sentA": "actor",
+      "coll": "a film ___ in Hollywood",
+      "collA": "actor"
+    },
+    {
+      "w": "secretary",
+      "vi": "thư ký",
+      "def": "a person who writes emails and answers the phone in an office for the boss",
+      "sent": "My boss's ___ answers the phone and writes his emails.",
+      "sentA": "secretary",
+      "coll": "the boss's ___, who writes his letters",
+      "collA": "secretary"
+    },
+    {
+      "w": "mechanic",
+      "vi": "thợ máy",
+      "def": "a person who repairs cars",
+      "sent": "My car doesn't start. I need a ___.",
+      "sentA": "mechanic",
+      "coll": "a car ___ in a garage",
+      "collA": "mechanic"
+    },
+    {
+      "w": "tour guide",
+      "vi": "hướng dẫn viên du lịch",
+      "def": "a person who shows visitors a city and tells them about it",
+      "sent": "The ___ shows people the old town and tells them about it.",
+      "sentA": "tour guide",
+      "coll": "a ___ who shows visitors the city",
+      "collA": "tour guide"
+    },
+    {
+      "w": "tourist",
+      "vi": "khách du lịch",
+      "def": "a person who visits a place on holiday",
+      "sent": "He's not from here. He's a ___ on holiday.",
+      "sentA": "tourist",
+      "coll": "a ___ on holiday with a map",
+      "collA": "tourist"
+    },
+    {
+      "w": "dangerous",
+      "vi": "nguy hiểm",
+      "def": "not safe",
+      "sent": "Don't go near the alligators. They're ___!",
+      "sentA": "dangerous",
+      "coll": "a ___ animal – stay away from it",
+      "collA": "dangerous"
+    }
+  ],
+  "translate": [
+    {
+      "vi": "Bạn làm nghề gì?",
+      "en": [
+        "What do you do?",
+        "What's your job?",
+        "What is your job?",
+        "What do you do for a living?"
+      ],
+      "word": "What do …?"
+    },
+    {
+      "vi": "Cô ấy làm việc ở bệnh viện.",
+      "en": [
+        "She works in a hospital.",
+        "She works at a hospital.",
+        "She works in the hospital.",
+        "She works at the hospital."
+      ],
+      "word": "She …"
+    },
+    {
+      "vi": "Anh ấy không thích công việc của mình.",
+      "en": [
+        "He doesn't like his job.",
+        "He does not like his job.",
+        "He doesn't like his work.",
+        "He does not like his work."
+      ],
+      "word": "He doesn't …"
+    },
+    {
+      "vi": "Họ không làm việc vào Chủ nhật.",
+      "en": [
+        "They don't work on Sunday.",
+        "They don't work on Sundays.",
+        "They do not work on Sunday.",
+        "They do not work on Sundays."
+      ],
+      "word": "They don't …"
+    },
+    {
+      "vi": "Chị gái tôi dạy tiếng Anh.",
+      "en": [
+        "My sister teaches English.",
+        "My older sister teaches English.",
+        "My elder sister teaches English.",
+        "My big sister teaches English."
+      ],
+      "word": "My sister …"
+    }
+  ],
+  "translate_seconds": 35
+}

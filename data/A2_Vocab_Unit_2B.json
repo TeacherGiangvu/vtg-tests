@@ -1,0 +1,243 @@
+{
+  "level": "A2",
+  "topic": "Unit_2B",
+  "title": "Vocabulary Quiz — Unit 2B: Do you worry about exams?",
+  "kicker": "Empower A2 · Unit 2B · Review",
+  "subtitle": "Studying, time and present simple questions from the lesson",
+  "seconds": 10,
+  "words": [
+    {
+      "w": "exam",
+      "vi": "kỳ thi, bài thi",
+      "def": "a big, important test at the end of a course",
+      "sent": "We have a big maths ___ at the end of the year.",
+      "sentA": "exam",
+      "coll": "the final ___ at the end of the course",
+      "collA": "exam"
+    },
+    {
+      "w": "notes",
+      "vi": "ghi chép",
+      "def": "words that you write down to help you remember",
+      "sent": "I listen to the teacher and write ___ in my notebook.",
+      "sentA": "notes",
+      "coll": "take ___ when the teacher talks",
+      "collA": "notes"
+    },
+    {
+      "w": "mark",
+      "vi": "điểm",
+      "def": "a number or letter that shows how good your work is",
+      "sent": "I got a good ___ in my English test: 9 out of 10!",
+      "sentA": "mark",
+      "coll": "a good ___: 9 out of 10",
+      "collA": "mark"
+    },
+    {
+      "w": "term",
+      "vi": "học kỳ",
+      "def": "one part of the school year",
+      "sent": "There are fifteen weeks in the first ___ of the school year.",
+      "sentA": "term",
+      "coll": "the first ___ of the school year",
+      "collA": "term"
+    },
+    {
+      "w": "timetable",
+      "vi": "thời gian biểu",
+      "def": "a plan that shows the days and times of your lessons",
+      "sent": "Look at the ___. We have English on Monday at 8:00.",
+      "sentA": "timetable",
+      "coll": "a ___ with the days and times of your lessons",
+      "collA": "timetable"
+    },
+    {
+      "w": "studies",
+      "vi": "việc học",
+      "def": "all the work you do at school or university",
+      "sent": "He works in the evening and does his university ___ in the day.",
+      "sentA": "studies",
+      "coll": "finish your university ___ and get a job",
+      "collA": "studies"
+    },
+    {
+      "w": "break",
+      "vi": "giờ nghỉ",
+      "def": "a short time when you stop working",
+      "sent": "I'm tired. Let's have a ten-minute ___.",
+      "sentA": "break",
+      "coll": "have a coffee ___",
+      "collA": "break"
+    },
+    {
+      "w": "pass",
+      "vi": "đỗ (kỳ thi)",
+      "def": "to do well in an exam",
+      "sent": "She studies hard and wants to ___ the exam.",
+      "sentA": "pass",
+      "coll": "___ the exam with 9 out of 10",
+      "collA": "pass"
+    },
+    {
+      "w": "fail",
+      "vi": "trượt (kỳ thi)",
+      "def": "to do badly in an exam",
+      "sent": "He never studies. I think he will ___ the exam.",
+      "sentA": "fail",
+      "coll": "___ the exam with 2 out of 10",
+      "collA": "fail"
+    },
+    {
+      "w": "half past four",
+      "vi": "4 giờ rưỡi",
+      "def": "4:30",
+      "sent": "It's 4:30. It's ___.",
+      "sentA": "half past four",
+      "coll": "at ___ (4:30)",
+      "collA": "half past four"
+    },
+    {
+      "w": "a quarter past four",
+      "vi": "4 giờ 15",
+      "def": "4:15",
+      "sent": "It's 4:15. It's ___.",
+      "sentA": "a quarter past four",
+      "coll": "at ___ (4:15)",
+      "collA": "a quarter past four"
+    },
+    {
+      "w": "a quarter to five",
+      "vi": "5 giờ kém 15",
+      "def": "4:45",
+      "sent": "It's 4:45. It's ___.",
+      "sentA": "a quarter to five",
+      "coll": "at ___ (4:45)",
+      "collA": "a quarter to five"
+    },
+    {
+      "w": "twenty past four",
+      "vi": "4 giờ 20",
+      "def": "4:20",
+      "sent": "It's 4:20. It's ___.",
+      "sentA": "twenty past four",
+      "coll": "at ___ (4:20)",
+      "collA": "twenty past four"
+    },
+    {
+      "w": "ten to five",
+      "vi": "5 giờ kém 10",
+      "def": "4:50",
+      "sent": "It's 4:50. It's ___.",
+      "sentA": "ten to five",
+      "coll": "at ___ (4:50)",
+      "collA": "ten to five"
+    },
+    {
+      "w": "worry",
+      "vi": "lo lắng",
+      "def": "to think that something bad can happen",
+      "sent": "Don't ___ about the test. It's very easy.",
+      "sentA": "worry",
+      "coll": "___ about your exam because it's difficult",
+      "collA": "worry"
+    },
+    {
+      "w": "remember",
+      "vi": "nhớ",
+      "def": "to keep something in your head; not to forget",
+      "sent": "I can't ___ all these new words. I always forget them.",
+      "sentA": "remember",
+      "coll": "___ new words and not forget them",
+      "collA": "remember"
+    },
+    {
+      "w": "routine",
+      "vi": "nếp sinh hoạt hằng ngày",
+      "def": "the things you do every day at the same time",
+      "sent": "I get up at six, run and have breakfast. It's my morning ___.",
+      "sentA": "routine",
+      "coll": "my morning ___: get up, run, have breakfast",
+      "collA": "routine"
+    },
+    {
+      "w": "full-time",
+      "vi": "toàn thời gian",
+      "def": "all day, every day of the working week",
+      "sent": "He works ___: forty hours a week.",
+      "sentA": "full-time",
+      "coll": "a ___ job, 40 hours a week",
+      "collA": "full-time"
+    },
+    {
+      "w": "part-time",
+      "vi": "bán thời gian",
+      "def": "only some hours of the day or week",
+      "sent": "She has a job in the day, so she studies ___: only six hours a week.",
+      "sentA": "part-time",
+      "coll": "a ___ job, only 10 hours a week",
+      "collA": "part-time"
+    },
+    {
+      "w": "library",
+      "vi": "thư viện",
+      "def": "a quiet place with a lot of books",
+      "sent": "I study at the ___ because it's quiet and it has a lot of books.",
+      "sentA": "library",
+      "coll": "borrow a book from the ___",
+      "collA": "library"
+    }
+  ],
+  "translate": [
+    {
+      "vi": "Mấy giờ rồi?",
+      "en": [
+        "What time is it?",
+        "What's the time?",
+        "What is the time?",
+        "What time is it now?"
+      ],
+      "word": "What time …?"
+    },
+    {
+      "vi": "Bạn có lo lắng về các kỳ thi không?",
+      "en": [
+        "Do you worry about exams?",
+        "Do you worry about the exams?",
+        "Do you worry about your exams?",
+        "Do you worry about tests?"
+      ],
+      "word": "Do you …?"
+    },
+    {
+      "vi": "Cô ấy có học ở thư viện không?",
+      "en": [
+        "Does she study at the library?",
+        "Does she study in the library?",
+        "Does she study in a library?",
+        "Does she study at a library?"
+      ],
+      "word": "Does she …?"
+    },
+    {
+      "vi": "Bạn học khi nào?",
+      "en": [
+        "When do you study?",
+        "What time do you study?"
+      ],
+      "word": "When …?"
+    },
+    {
+      "vi": "Một tuần bạn học bao nhiêu tiếng?",
+      "en": [
+        "How many hours a week do you study?",
+        "How many hours do you study a week?",
+        "How many hours do you study every week?",
+        "How many hours per week do you study?",
+        "How many hours do you study per week?",
+        "How many hours do you study each week?"
+      ],
+      "word": "How many hours …?"
+    }
+  ],
+  "translate_seconds": 35
+}
